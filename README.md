@@ -12,7 +12,7 @@
 [vibe](https://github.com/Aneesh495/vibe) · Chat system with a custom binary protocol, replicated logs, and an offline outbox  
 
 **Graphics & Hardware**  
-[emberfall](https://github.com/Aneesh495/emberfall) · 3D game engine with a Vulkan renderer, a scene editor, and a three-level co-op puzzler  
+[emberfall](https://github.com/Aneesh495/emberfall) · 3D game engine with a Vulkan renderer, a scene editor, and a 30-level co-op puzzler  
 [cathode](https://github.com/Aneesh495/cathode) · CPU rasterizer with hand-written NEON, NTSC composite encoding, and CRT emulation  
 [talos](https://github.com/Aneesh495/talos) · Dual-issue RISC-V core with register renaming and out-of-order execution  
 
