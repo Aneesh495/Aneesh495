@@ -1,14 +1,32 @@
 # Aneesh Krishna
 
-Computer science at Purdue · [Portfolio and engineering notes](https://aneeshkrishna.dev/)
+**Systems**  
+[lockstep](https://github.com/Aneesh495/lockstep) · Exchange engine with price-time matching, pre-trade risk checks, and log replay  
+[splice](https://github.com/Aneesh495/splice) · Unix shell with quote-aware parsing, explicit file descriptor plans, and job control  
+[cairn](https://github.com/Aneesh495/cairn) · Deduplicating archive that rebuilds files from parity when drives go missing  
+[anvil](https://github.com/Aneesh495/anvil) · Git-compatible engine with packfile decoding, wire protocol support, and embeddable bindings  
 
-## Selected projects
+**Distributed Systems**  
+[meridian](https://github.com/Aneesh495/meridian) · Sharded database with Raft replication, MVCC, and cross-shard transactions  
+[helix](https://github.com/Aneesh495/helix) · Transaction engine with leaderless consensus, parallel execution, and Merkle proofs  
+[vibe](https://github.com/Aneesh495/vibe) · Chat system with a custom binary protocol, replicated logs, and an offline outbox  
 
-- [Stratum](https://github.com/Aneesh495/stratum) — x86-64 UEFI kernel, SMP scheduling, native user programs, and a virtio-backed filesystem.
-- [Cinder](https://github.com/Aneesh495/cinder) — original C17-core compiler with typed IR, scalar optimization, and x86-64 ELF object emission.
-- [VectorTick](https://github.com/Aneesh495/vectortick) — C++20 columnar storage, typed SQL execution, and experimental native JIT for market-data analytics.
-- [Planck](https://github.com/Aneesh495/planck) — RV32IM interpreter, assembler, and experimental timing model implemented in x86-64 assembly.
-- [Crucible](https://github.com/Aneesh495/crucible) — deterministic concurrency simulation and bounded schedule exploration in C#.
-- [Caissa](https://github.com/Aneesh495/caissa) — C++23 UCI chess engine for standard chess and Chess960, with a classical default evaluator.
+**Graphics & Hardware**  
+[emberfall](https://github.com/Aneesh495/emberfall) · 3D game engine with a Vulkan renderer, a scene editor, and a 30-level co-op puzzler  
+[cathode](https://github.com/Aneesh495/cathode) · CPU rasterizer with hand-written NEON, NTSC composite encoding, and CRT emulation  
+[talos](https://github.com/Aneesh495/talos) · Dual-issue RISC-V core with register renaming and out-of-order execution  
 
-[Browse all repositories](https://github.com/Aneesh495?tab=repositories).
+**Compilers & Reasoning**  
+[fathom](https://github.com/Aneesh495/fathom) · Compiler and bytecode VM with path-dependent types and contextual argument resolution  
+[athanor](https://github.com/Aneesh495/athanor) · Superoptimizer that uses e-graphs to search for cheaper equivalent programs  
+[axiom](https://github.com/Aneesh495/axiom) · SMT solver with conflict-driven search and weakest-precondition verification  
+[noema](https://github.com/Aneesh495/noema) · Neural proof search with lemma retrieval and independent proof checking  
+
+**Scientific Inference**  
+[diachron](https://github.com/Aneesh495/diachron) · Infers dated language trees from cognates, modeling borrowing and uncertain geography  
+[lithora](https://github.com/Aneesh495/lithora) · Reconstructs tectonic plate motion and models present-day crustal deformation  
+[asterion](https://github.com/Aneesh495/asterion) · Learns molecular energies from geometry and takes gradients to get conservative forces  
+
+**Physics & Signals**  
+[umbra](https://github.com/Aneesh495/umbra) · Solver for relativistic plasma and polarized ray tracing around spinning black holes  
+[quartz](https://github.com/Aneesh495/quartz) · Radio simulator with rational sample clocks, OFDM, and repeatable channel experiments
