@@ -1,9 +1,9 @@
 name: Project link checker tests
 on:
   push:
-    paths: ['scripts/**', '.github/workflows/checker-tests.yml']
+    paths: ['README.md', 'scripts/**', '.github/workflows/checker-tests.yml']
   pull_request:
-    paths: ['scripts/**', '.github/workflows/checker-tests.yml']
+    paths: ['README.md', 'scripts/**', '.github/workflows/checker-tests.yml']
 permissions:
   contents: read
 jobs:
@@ -18,3 +18,8 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Check listed public repositories
+        if: matrix.python == '3.14'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/check_project_links.py
